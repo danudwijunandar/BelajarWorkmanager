@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#F5F5F5"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/page_title"
+        android:textSize="24sp"
+        android:fitsSystemWindows="true"
+        android:textColor="@android:color/black"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:strokeWidth="0dp"
+        app:cardElevation="2dp"
+        android:layout_marginBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/enter_city_name"
+                android:textSize="12sp"
+                android:textAllCaps="true"
+                android:textStyle="bold"
+                android:layout_marginBottom="8dp"/>
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:id="@+id/et_city"
+                android:hint="@string/city_hint"
+                android:inputType="text"
+                android:paddingHorizontal="16dp"
+                android:background="@drawable/edittext_rounded_bg"
+                android:textSize="16sp"/>
+
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:id="@+id/btn_one_time_task"
+        android:text="@string/run_one_time_task"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        app:cornerRadius="16dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center">
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:id="@+id/btn_periodic_task"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:text="@string/run_periodic_task"
+            app:cornerRadius="12dp"/>
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="56dp"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:id="@+id/btn_cancel_task"
+            android:layout_weight="1"
+            android:textColor="#F44336"
+            app:strokeColor="#F44336"
+            android:text="@string/cancel_periodic_task"
+            app:cornerRadius="12dp"/>
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#ABA6A6"
+        android:layout_marginVertical="24dp"/>
+
+    <TextView
+        android:id="@+id/tv_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/status"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        android:fontFamily="monospace"/>
+</LinearLayout>
